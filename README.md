@@ -1,4 +1,3 @@
-bar-chart-generator data-visualization ai-chart-maker text-to-chart 柱状图生成 数据可视化 图表制作 ai生成图表 数据分析 hanyuai free-online-tool
 
 
 # 📊 AI 柱状图生成器 (Bar Chart Generator) - 免费在线数据可视化图表制作工具
